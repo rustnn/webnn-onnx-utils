@@ -2,8 +2,8 @@
 
 Shared ONNX/WebNN conversion utilities used by:
 
-- `rust-webnn-graph` (WebNN → ONNX)
-- `webnn-wg` (ONNX → WebNN)
+- [rustnn](https://github.com/rustnn/rustnn) for WebNN → ONNX export
+- [onnx2webnn](https://github.com/rustnn/onnx2webnn) for ONNX → WebNN import
 
 This crate is intentionally small and modular. It provides:
 
