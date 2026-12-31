@@ -7,10 +7,10 @@
 `webnn-onnx-utils` is a shared Rust library that centralizes common logic for
 bidirectional conversion between **WebNN** and **ONNX**.
 
-It exists to eliminate duplicated, diverging implementations currently found in:
+The two consumers share these utilities.
 
-- `rustnn` (WebNN → ONNX) located at https://github.com/tarekziade/rustnn
-- `webnn-graph` (ONNX → WebNN) located at https://github.com/tarekziade/webnn-graph
+- [rustnn](https://github.com/rustnn/rustnn) exports WebNN to ONNX.
+- [onnx2webnn](https://github.com/rustnn/onnx2webnn) imports ONNX into WebNN.
 
 The crate intentionally focuses on **low-level, format-agnostic utilities** and
 does **not** own graph-level representations, conversion pipelines, or policy.
@@ -164,7 +164,7 @@ When adding new functionality:
 ## Expected Consumers
 
 - `rustnn`
-- `webnn-wg`
+- `onnx2webnn`
 - Potential future converters (e.g. TFLite, CoreML, custom DSLs)
 
 This crate is intended to be **foundational infrastructure**.
